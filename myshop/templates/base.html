@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Магазин электротоваров{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="{% url 'products:list' %}" class="logo">⚡ Электротовары</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="{% url 'products:list' %}">Главная</a></li>
+                    <li><a href="{% url 'cart:detail' %}">Корзина</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Магазин электротоваров. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
+

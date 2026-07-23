@@ -105,7 +105,7 @@ AUTH_PASSWORD_VALIDATORS = [
 # Internationalization
 # https://docs.djangoproject.com/en/4.2/topics/i18n/
 
-LANGUAGE_CODE = 'en-us'
+LANGUAGE_CODE = 'ru-ru'
 
 TIME_ZONE = 'UTC'
 
@@ -119,9 +119,12 @@ USE_TZ = True
 
 # Static files (CSS, JavaScript, Images)
 STATIC_URL = 'static/'
+STATICFILES_DIRS = [BASE_DIR / 'static']
 
 # URL для доступа к медиафайлам через браузер
 MEDIA_URL = '/media/'
 
 # Путь к папке на компьютере, где физически будут лежать файлы
 MEDIA_ROOT = BASE_DIR / 'media'
+
+CART_SESSION_ID = 'cart' 
